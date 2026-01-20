@@ -1,0 +1,115 @@
+.container {
+    max-width: 700px;
+    margin: 0 auto;
+}
+
+.title {
+    margin-bottom: var(--spacing-sm);
+}
+
+.subtitle {
+    color: var(--text-tertiary);
+    margin-bottom: var(--spacing-xl);
+}
+
+.form {
+    display: flex;
+    flex-direction: column;
+    gap: var(--spacing-lg);
+}
+
+.field {
+    display: flex;
+    flex-direction: column;
+    gap: var(--spacing-sm);
+}
+
+.helpText {
+    color: var(--text-muted);
+    font-size: 0.875rem;
+}
+
+.checkboxField {
+    padding: var(--spacing-md) 0;
+}
+
+.checkbox {
+    display: flex;
+    align-items: center;
+    gap: var(--spacing-sm);
+    cursor: pointer;
+    user-select: none;
+}
+
+.checkbox input[type="checkbox"] {
+    width: 20px;
+    height: 20px;
+    cursor: pointer;
+    accent-color: var(--accent-primary);
+}
+
+.checkbox span {
+    font-weight: 500;
+    color: var(--text-secondary);
+}
+
+/* Results */
+.result {
+    text-align: center;
+}
+
+.successIcon {
+    font-size: 4rem;
+    margin-bottom: var(--spacing-md);
+    animation: fadeIn 0.5s ease-out;
+}
+
+.result h3 {
+    margin-bottom: var(--spacing-xl);
+}
+
+.resultField {
+    margin-bottom: var(--spacing-lg);
+    text-align: left;
+}
+
+.resultField label {
+    display: block;
+    margin-bottom: var(--spacing-sm);
+    color: var(--text-tertiary);
+    font-weight: 600;
+    font-size: 0.875rem;
+    text-transform: uppercase;
+    letter-spacing: 0.05em;
+}
+
+.codeBlock {
+    display: block;
+    background: var(--bg-tertiary);
+    border: 1px solid var(--border-color);
+    border-radius: var(--radius-md);
+    padding: var(--spacing-md);
+    font-family: var(--font-mono);
+    font-size: 0.8125rem;
+    color: var(--text-primary);
+    word-break: break-all;
+    line-height: 1.5;
+}
+
+.resultActions {
+    display: flex;
+    gap: var(--spacing-md);
+    margin-top: var(--spacing-xl);
+    justify-content: center;
+    flex-wrap: wrap;
+}
+
+@media (max-width: 768px) {
+    .resultActions {
+        flex-direction: column;
+    }
+
+    .resultActions button {
+        width: 100%;
+    }
+}

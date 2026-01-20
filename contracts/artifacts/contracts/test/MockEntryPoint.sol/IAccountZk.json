@@ -1,0 +1,102 @@
+{
+  "_format": "hh-sol-artifact-1",
+  "contractName": "IAccountZk",
+  "sourceName": "contracts/test/MockEntryPoint.sol",
+  "abi": [
+    {
+      "inputs": [
+        {
+          "internalType": "address[]",
+          "name": "targets",
+          "type": "address[]"
+        },
+        {
+          "internalType": "uint256[]",
+          "name": "values",
+          "type": "uint256[]"
+        },
+        {
+          "internalType": "bytes[]",
+          "name": "dataArray",
+          "type": "bytes[]"
+        },
+        {
+          "internalType": "bytes",
+          "name": "intentSignature",
+          "type": "bytes"
+        },
+        {
+          "internalType": "uint256",
+          "name": "intentExpiration",
+          "type": "uint256"
+        },
+        {
+          "internalType": "bytes32",
+          "name": "identityCommitment",
+          "type": "bytes32"
+        },
+        {
+          "internalType": "bytes32",
+          "name": "nonce",
+          "type": "bytes32"
+        }
+      ],
+      "name": "batchExecuteWithZkIdentity",
+      "outputs": [],
+      "stateMutability": "nonpayable",
+      "type": "function"
+    },
+    {
+      "inputs": [
+        {
+          "internalType": "address",
+          "name": "to",
+          "type": "address"
+        },
+        {
+          "internalType": "uint256",
+          "name": "value",
+          "type": "uint256"
+        },
+        {
+          "internalType": "bytes",
+          "name": "data",
+          "type": "bytes"
+        },
+        {
+          "internalType": "bytes",
+          "name": "intentSignature",
+          "type": "bytes"
+        },
+        {
+          "internalType": "uint256",
+          "name": "intentExpiration",
+          "type": "uint256"
+        },
+        {
+          "internalType": "bytes32",
+          "name": "identityCommitment",
+          "type": "bytes32"
+        },
+        {
+          "internalType": "bytes",
+          "name": "identityProof",
+          "type": "bytes"
+        },
+        {
+          "internalType": "bytes32",
+          "name": "nonce",
+          "type": "bytes32"
+        }
+      ],
+      "name": "executeWithZkIdentity",
+      "outputs": [],
+      "stateMutability": "nonpayable",
+      "type": "function"
+    }
+  ],
+  "bytecode": "0x",
+  "deployedBytecode": "0x",
+  "linkReferences": {},
+  "deployedLinkReferences": {}
+}

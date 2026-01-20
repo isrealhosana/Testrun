@@ -1,0 +1,50 @@
+{
+  "_format": "hh-sol-artifact-1",
+  "contractName": "UserOperationLib",
+  "sourceName": "@account-abstraction/contracts/core/UserOperationLib.sol",
+  "abi": [
+    {
+      "inputs": [],
+      "name": "PAYMASTER_DATA_OFFSET",
+      "outputs": [
+        {
+          "internalType": "uint256",
+          "name": "",
+          "type": "uint256"
+        }
+      ],
+      "stateMutability": "view",
+      "type": "function"
+    },
+    {
+      "inputs": [],
+      "name": "PAYMASTER_POSTOP_GAS_OFFSET",
+      "outputs": [
+        {
+          "internalType": "uint256",
+          "name": "",
+          "type": "uint256"
+        }
+      ],
+      "stateMutability": "view",
+      "type": "function"
+    },
+    {
+      "inputs": [],
+      "name": "PAYMASTER_VALIDATION_GAS_OFFSET",
+      "outputs": [
+        {
+          "internalType": "uint256",
+          "name": "",
+          "type": "uint256"
+        }
+      ],
+      "stateMutability": "view",
+      "type": "function"
+    }
+  ],
+  "bytecode": "0x6080806040523460175760b79081601d823930815050f35b600080fdfe6080806040526004361015601257600080fd5b60003560e01c90816325093e1b14606d57508063b29a8ff41460575763ede3150214603c57600080fd5b6000366003190112605257602060405160348152f35b600080fd5b6000366003190112605257602060405160148152f35b600036600319011260525780602460209252f3fea2646970667358221220166b7ff4ece83787ecc206c6105839c9ad1f5fdfa666c52d9b16237a82630bcf64736f6c634300081c0033",
+  "deployedBytecode": "0x6080806040526004361015601257600080fd5b60003560e01c90816325093e1b14606d57508063b29a8ff41460575763ede3150214603c57600080fd5b6000366003190112605257602060405160348152f35b600080fd5b6000366003190112605257602060405160148152f35b600036600319011260525780602460209252f3fea2646970667358221220166b7ff4ece83787ecc206c6105839c9ad1f5fdfa666c52d9b16237a82630bcf64736f6c634300081c0033",
+  "linkReferences": {},
+  "deployedLinkReferences": {}
+}

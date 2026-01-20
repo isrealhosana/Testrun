@@ -11,6 +11,7 @@
   "license": "ISC",
   "type": "commonjs",
   "dependencies": {
+    "@provablehq/sdk": "^0.9.15",
     "@types/node": "^25.0.8",
     "ethers": "^6.16.0",
     "ts-node": "^10.9.2",

@@ -1,0 +1,1065 @@
+{
+  "version": "3.4",
+  "log": [
+    {
+      "@account-abstraction/contracts/core/BaseAccount.sol:BaseAccount": {
+        "src": "@account-abstraction/contracts/core/BaseAccount.sol:16",
+        "inherit": [
+          "@account-abstraction/contracts/interfaces/IAccount.sol:IAccount"
+        ],
+        "libraries": [],
+        "methods": [
+          "getNonce()",
+          "entryPoint()",
+          "validateUserOp((address,uint256,bytes,bytes,bytes32,uint256,bytes32,bytes,bytes),bytes32,uint256)"
+        ],
+        "linkReferences": [],
+        "errors": [],
+        "layout": {
+          "storage": [],
+          "types": {},
+          "layoutVersion": "1.2",
+          "flat": false,
+          "namespaces": {}
+        },
+        "solcVersion": "0.8.28"
+      },
+      "@account-abstraction/contracts/core/UserOperationLib.sol:UserOperationLib": {
+        "src": "@account-abstraction/contracts/core/UserOperationLib.sol:12",
+        "version": {
+          "withMetadata": "fc2cb49faea386f6ef3967882cc588d90855dcefed477c662169d973c8d91536",
+          "withoutMetadata": "72915879c6df7477cf05ef9421e04751240ffa2216dd036a035772d12fafe7cc",
+          "linkedWithoutMetadata": "72915879c6df7477cf05ef9421e04751240ffa2216dd036a035772d12fafe7cc"
+        },
+        "inherit": [],
+        "libraries": [],
+        "methods": [],
+        "linkReferences": [],
+        "errors": [],
+        "layout": {
+          "storage": [],
+          "types": {},
+          "layoutVersion": "1.2",
+          "flat": false,
+          "namespaces": {}
+        },
+        "solcVersion": "0.8.28"
+      },
+      "@account-abstraction/contracts/interfaces/IAccount.sol:IAccount": {
+        "src": "@account-abstraction/contracts/interfaces/IAccount.sol:6",
+        "inherit": [],
+        "libraries": [],
+        "methods": [
+          "validateUserOp((address,uint256,bytes,bytes,bytes32,uint256,bytes32,bytes,bytes),bytes32,uint256)"
+        ],
+        "linkReferences": [],
+        "errors": [],
+        "layout": {
+          "storage": [],
+          "types": {},
+          "layoutVersion": "1.2",
+          "flat": false,
+          "namespaces": {}
+        },
+        "solcVersion": "0.8.28"
+      },
+      "@account-abstraction/contracts/interfaces/IAggregator.sol:IAggregator": {
+        "src": "@account-abstraction/contracts/interfaces/IAggregator.sol:9",
+        "inherit": [],
+        "libraries": [],
+        "methods": [
+          "validateSignatures(struct PackedUserOperation[],bytes)",
+          "validateUserOpSignature((address,uint256,bytes,bytes,bytes32,uint256,bytes32,bytes,bytes))",
+          "aggregateSignatures(struct PackedUserOperation[])"
+        ],
+        "linkReferences": [],
+        "errors": [],
+        "layout": {
+          "storage": [],
+          "types": {},
+          "layoutVersion": "1.2",
+          "flat": false,
+          "namespaces": {}
+        },
+        "solcVersion": "0.8.28"
+      },
+      "@account-abstraction/contracts/interfaces/IEntryPoint.sol:IEntryPoint": {
+        "src": "@account-abstraction/contracts/interfaces/IEntryPoint.sol:17",
+        "inherit": [
+          "@account-abstraction/contracts/interfaces/INonceManager.sol:INonceManager",
+          "@account-abstraction/contracts/interfaces/IStakeManager.sol:IStakeManager"
+        ],
+        "libraries": [],
+        "methods": [
+          "handleOps(struct PackedUserOperation[],address payable)",
+          "handleAggregatedOps(struct IEntryPoint.UserOpsPerAggregator[],address payable)",
+          "getUserOpHash((address,uint256,bytes,bytes,bytes32,uint256,bytes32,bytes,bytes))",
+          "getSenderAddress(bytes)",
+          "delegateAndRevert(address,bytes)"
+        ],
+        "linkReferences": [],
+        "errors": [],
+        "layout": {
+          "storage": [],
+          "types": {},
+          "layoutVersion": "1.2",
+          "flat": false,
+          "namespaces": {}
+        },
+        "solcVersion": "0.8.28"
+      },
+      "@account-abstraction/contracts/interfaces/INonceManager.sol:INonceManager": {
+        "src": "@account-abstraction/contracts/interfaces/INonceManager.sol:4",
+        "inherit": [],
+        "libraries": [],
+        "methods": [
+          "getNonce(address,uint192)",
+          "incrementNonce(uint192)"
+        ],
+        "linkReferences": [],
+        "errors": [],
+        "layout": {
+          "storage": [],
+          "types": {},
+          "layoutVersion": "1.2",
+          "flat": false,
+          "namespaces": {}
+        },
+        "solcVersion": "0.8.28"
+      },
+      "@account-abstraction/contracts/interfaces/IStakeManager.sol:IStakeManager": {
+        "src": "@account-abstraction/contracts/interfaces/IStakeManager.sol:9",
+        "inherit": [],
+        "libraries": [],
+        "methods": [
+          "getDepositInfo(address)",
+          "balanceOf(address)",
+          "depositTo(address)",
+          "addStake(uint32)",
+          "unlockStake()",
+          "withdrawStake(address payable)",
+          "withdrawTo(address payable,uint256)"
+        ],
+        "linkReferences": [],
+        "errors": [],
+        "layout": {
+          "storage": [],
+          "types": {},
+          "layoutVersion": "1.2",
+          "flat": false,
+          "namespaces": {}
+        },
+        "solcVersion": "0.8.28"
+      },
+      "@openzeppelin/contracts/utils/Panic.sol:Panic": {
+        "src": "@openzeppelin/contracts/utils/Panic.sol:26",
+        "version": {
+          "withMetadata": "3cb3b809cdc82f86b4909d3533f3858cfb32c6efb65fb8c5ede865413be27ad6",
+          "withoutMetadata": "e2a89a66865458f0d9fedd4bc7faf0ee62e4c341d176ab79d29bd77a1bdfc32a",
+          "linkedWithoutMetadata": "e2a89a66865458f0d9fedd4bc7faf0ee62e4c341d176ab79d29bd77a1bdfc32a"
+        },
+        "inherit": [],
+        "libraries": [],
+        "methods": [],
+        "linkReferences": [],
+        "errors": [],
+        "layout": {
+          "storage": [],
+          "types": {},
+          "layoutVersion": "1.2",
+          "flat": false,
+          "namespaces": {}
+        },
+        "solcVersion": "0.8.28"
+      },
+      "@openzeppelin/contracts/utils/Strings.sol:Strings": {
+        "src": "@openzeppelin/contracts/utils/Strings.sol:13",
+        "version": {
+          "withMetadata": "b52b9f904128059f4b8cae7c8d88e6c991c946aed012fad338faedcfd1bc45ba",
+          "withoutMetadata": "e2a89a66865458f0d9fedd4bc7faf0ee62e4c341d176ab79d29bd77a1bdfc32a",
+          "linkedWithoutMetadata": "e2a89a66865458f0d9fedd4bc7faf0ee62e4c341d176ab79d29bd77a1bdfc32a"
+        },
+        "inherit": [],
+        "libraries": [],
+        "methods": [],
+        "linkReferences": [],
+        "errors": [],
+        "layout": {
+          "storage": [],
+          "types": {},
+          "layoutVersion": "1.2",
+          "flat": false,
+          "namespaces": {}
+        },
+        "solcVersion": "0.8.28"
+      },
+      "@openzeppelin/contracts/utils/cryptography/ECDSA.sol:ECDSA": {
+        "src": "@openzeppelin/contracts/utils/cryptography/ECDSA.sol:12",
+        "version": {
+          "withMetadata": "d9364d11aea25ca8166ca9e9863d49004eb6515adb4a36537da0ea8b2dfbc7c2",
+          "withoutMetadata": "e2a89a66865458f0d9fedd4bc7faf0ee62e4c341d176ab79d29bd77a1bdfc32a",
+          "linkedWithoutMetadata": "e2a89a66865458f0d9fedd4bc7faf0ee62e4c341d176ab79d29bd77a1bdfc32a"
+        },
+        "inherit": [],
+        "libraries": [],
+        "methods": [],
+        "linkReferences": [],
+        "errors": [],
+        "layout": {
+          "storage": [],
+          "types": {},
+          "layoutVersion": "1.2",
+          "flat": false,
+          "namespaces": {}
+        },
+        "solcVersion": "0.8.28"
+      },
+      "@openzeppelin/contracts/utils/cryptography/MessageHashUtils.sol:MessageHashUtils": {
+        "src": "@openzeppelin/contracts/utils/cryptography/MessageHashUtils.sol:15",
+        "version": {
+          "withMetadata": "bb55ba1948a67328cd5f9c141a02c0872a1a2337291251a8dbca2f035cf32a43",
+          "withoutMetadata": "e2a89a66865458f0d9fedd4bc7faf0ee62e4c341d176ab79d29bd77a1bdfc32a",
+          "linkedWithoutMetadata": "e2a89a66865458f0d9fedd4bc7faf0ee62e4c341d176ab79d29bd77a1bdfc32a"
+        },
+        "inherit": [],
+        "libraries": [],
+        "methods": [],
+        "linkReferences": [],
+        "errors": [],
+        "layout": {
+          "storage": [],
+          "types": {},
+          "layoutVersion": "1.2",
+          "flat": false,
+          "namespaces": {}
+        },
+        "solcVersion": "0.8.28"
+      },
+      "@openzeppelin/contracts/utils/math/Math.sol:Math": {
+        "src": "@openzeppelin/contracts/utils/math/Math.sol:12",
+        "version": {
+          "withMetadata": "bcd43b00a7aa1517fbfeac05d8140bf681f86cc0b2acb0595370262dfdde9db6",
+          "withoutMetadata": "e2a89a66865458f0d9fedd4bc7faf0ee62e4c341d176ab79d29bd77a1bdfc32a",
+          "linkedWithoutMetadata": "e2a89a66865458f0d9fedd4bc7faf0ee62e4c341d176ab79d29bd77a1bdfc32a"
+        },
+        "inherit": [],
+        "libraries": [],
+        "methods": [],
+        "linkReferences": [],
+        "errors": [],
+        "layout": {
+          "storage": [],
+          "types": {},
+          "layoutVersion": "1.2",
+          "flat": false,
+          "namespaces": {}
+        },
+        "solcVersion": "0.8.28"
+      },
+      "@openzeppelin/contracts/utils/math/SafeCast.sol:SafeCast": {
+        "src": "@openzeppelin/contracts/utils/math/SafeCast.sol:19",
+        "version": {
+          "withMetadata": "0a8da231d963a69c366d2b5d218343c4b8015a88a2fea9093f6802fca26546b7",
+          "withoutMetadata": "e2a89a66865458f0d9fedd4bc7faf0ee62e4c341d176ab79d29bd77a1bdfc32a",
+          "linkedWithoutMetadata": "e2a89a66865458f0d9fedd4bc7faf0ee62e4c341d176ab79d29bd77a1bdfc32a"
+        },
+        "inherit": [],
+        "libraries": [],
+        "methods": [],
+        "linkReferences": [],
+        "errors": [],
+        "layout": {
+          "storage": [],
+          "types": {},
+          "layoutVersion": "1.2",
+          "flat": false,
+          "namespaces": {}
+        },
+        "solcVersion": "0.8.28"
+      },
+      "@openzeppelin/contracts/utils/math/SignedMath.sol:SignedMath": {
+        "src": "@openzeppelin/contracts/utils/math/SignedMath.sol:11",
+        "version": {
+          "withMetadata": "4f5596c00e27e82c31befdfa2c1f66d9f13a069c15307eca3166773453f7abba",
+          "withoutMetadata": "e2a89a66865458f0d9fedd4bc7faf0ee62e4c341d176ab79d29bd77a1bdfc32a",
+          "linkedWithoutMetadata": "e2a89a66865458f0d9fedd4bc7faf0ee62e4c341d176ab79d29bd77a1bdfc32a"
+        },
+        "inherit": [],
+        "libraries": [],
+        "methods": [],
+        "linkReferences": [],
+        "errors": [],
+        "layout": {
+          "storage": [],
+          "types": {},
+          "layoutVersion": "1.2",
+          "flat": false,
+          "namespaces": {}
+        },
+        "solcVersion": "0.8.28"
+      },
+      "contracts/ILIFSmartAccount.sol:ILIFSmartAccount": {
+        "src": "contracts/ILIFSmartAccount.sol:12",
+        "version": {
+          "withMetadata": "5b9f7fb13195570f7a0cb19d705dde50d99c57e7aba16e575c7b1e9e61c0f03a",
+          "withoutMetadata": "cdebbca1657850f91c3cfc9110580126226c7e31af6871c7e2dd2439210e5f01",
+          "linkedWithoutMetadata": "cdebbca1657850f91c3cfc9110580126226c7e31af6871c7e2dd2439210e5f01"
+        },
+        "inherit": [
+          "@account-abstraction/contracts/core/BaseAccount.sol:BaseAccount",
+          "@account-abstraction/contracts/interfaces/IAccount.sol:IAccount"
+        ],
+        "libraries": [],
+        "methods": [
+          "(address,address)",
+          "entryPoint()",
+          "executeWithIntent(address,uint256,bytes,bytes,uint256)",
+          "()"
+        ],
+        "linkReferences": [],
+        "errors": [
+          {
+            "kind": "constructor",
+            "contract": "ILIFSmartAccount",
+            "src": "contracts/ILIFSmartAccount.sol:28"
+          },
+          {
+            "kind": "state-variable-immutable",
+            "name": "_entryPoint",
+            "src": "contracts/ILIFSmartAccount.sol:18"
+          }
+        ],
+        "layout": {
+          "storage": [
+            {
+              "contract": "ILIFSmartAccount",
+              "label": "owner",
+              "type": "t_address",
+              "src": "contracts/ILIFSmartAccount.sol:19"
+            }
+          ],
+          "types": {
+            "t_address": {
+              "label": "address"
+            }
+          },
+          "layoutVersion": "1.2",
+          "flat": false,
+          "namespaces": {}
+        },
+        "solcVersion": "0.8.28"
+      },
+      "contracts/ILIFSmartAccountZk.sol:ILIFSmartAccountZk": {
+        "src": "contracts/ILIFSmartAccountZk.sol:14",
+        "version": {
+          "withMetadata": "194cb8ff042ef17fd2b7837217bda2ca966946c4034d551e15b5fe5acef3da79",
+          "withoutMetadata": "af94c179c48f3c6770f526f4b7e9cb36ef39019b0703f3b4a1c7d1a1ddf1eea5",
+          "linkedWithoutMetadata": "af94c179c48f3c6770f526f4b7e9cb36ef39019b0703f3b4a1c7d1a1ddf1eea5"
+        },
+        "inherit": [
+          "contracts/ILIFSmartAccount.sol:ILIFSmartAccount",
+          "@account-abstraction/contracts/core/BaseAccount.sol:BaseAccount",
+          "@account-abstraction/contracts/interfaces/IAccount.sol:IAccount"
+        ],
+        "libraries": [],
+        "methods": [
+          "(address,address,address)",
+          "linkZkIdentity(bytes32,bytes)",
+          "revokeZkIdentity(bytes32)",
+          "executeWithZkIdentity(address,uint256,bytes,bytes,uint256,bytes32,bytes,bytes32)",
+          "batchExecuteWithZkIdentity(address[],uint256[],bytes[],bytes,uint256,bytes32,bytes32)"
+        ],
+        "linkReferences": [],
+        "errors": [
+          {
+            "kind": "constructor",
+            "contract": "ILIFSmartAccountZk",
+            "src": "contracts/ILIFSmartAccountZk.sol:38"
+          },
+          {
+            "kind": "state-variable-immutable",
+            "name": "zkIdentityRegistry",
+            "src": "contracts/ILIFSmartAccountZk.sol:19"
+          }
+        ],
+        "layout": {
+          "storage": [
+            {
+              "contract": "ILIFSmartAccountZk",
+              "label": "linkedIdentities",
+              "type": "t_mapping(t_bytes32,t_bool)",
+              "src": "contracts/ILIFSmartAccountZk.sol:22"
+            },
+            {
+              "contract": "ILIFSmartAccountZk",
+              "label": "executedIntents",
+              "type": "t_mapping(t_bytes32,t_bool)",
+              "src": "contracts/ILIFSmartAccountZk.sol:25"
+            }
+          ],
+          "types": {
+            "t_mapping(t_bytes32,t_bool)": {
+              "label": "mapping(bytes32 => bool)"
+            },
+            "t_bytes32": {
+              "label": "bytes32"
+            },
+            "t_bool": {
+              "label": "bool"
+            }
+          },
+          "layoutVersion": "1.2",
+          "flat": false,
+          "namespaces": {}
+        },
+        "solcVersion": "0.8.28"
+      },
+      "contracts/MockZkIdentityRegistry.sol:MockZkIdentityRegistry": {
+        "src": "contracts/MockZkIdentityRegistry.sol:11",
+        "version": {
+          "withMetadata": "cc8b24d81a4829d65ff17afa91210b9199b71bf7f7724ba4abeb66d0f18ca112",
+          "withoutMetadata": "5c30e81e252bdccde68af3acea57453b4d72a0ce5031ea9a760caecd6ec4d584",
+          "linkedWithoutMetadata": "5c30e81e252bdccde68af3acea57453b4d72a0ce5031ea9a760caecd6ec4d584"
+        },
+        "inherit": [
+          "contracts/interfaces/IZkIdentity.sol:IZkIdentity"
+        ],
+        "libraries": [],
+        "methods": [
+          "verifyIdentityCredential(bytes32,bytes,bytes32[])",
+          "linkIdentity(address,bytes32,bytes)",
+          "revokeIdentity(address,bytes32)",
+          "isIdentityLinked(address,bytes32)",
+          "getIdentityOwner(bytes32)"
+        ],
+        "linkReferences": [],
+        "errors": [],
+        "layout": {
+          "storage": [
+            {
+              "contract": "MockZkIdentityRegistry",
+              "label": "accountIdentities",
+              "type": "t_mapping(t_address,t_mapping(t_bytes32,t_bool))",
+              "src": "contracts/MockZkIdentityRegistry.sol:13"
+            },
+            {
+              "contract": "MockZkIdentityRegistry",
+              "label": "identityOwners",
+              "type": "t_mapping(t_bytes32,t_address)",
+              "src": "contracts/MockZkIdentityRegistry.sol:14"
+            }
+          ],
+          "types": {
+            "t_mapping(t_address,t_mapping(t_bytes32,t_bool))": {
+              "label": "mapping(address => mapping(bytes32 => bool))"
+            },
+            "t_address": {
+              "label": "address"
+            },
+            "t_mapping(t_bytes32,t_bool)": {
+              "label": "mapping(bytes32 => bool)"
+            },
+            "t_bytes32": {
+              "label": "bytes32"
+            },
+            "t_bool": {
+              "label": "bool"
+            },
+            "t_mapping(t_bytes32,t_address)": {
+              "label": "mapping(bytes32 => address)"
+            }
+          },
+          "layoutVersion": "1.2",
+          "flat": false,
+          "namespaces": {}
+        },
+        "solcVersion": "0.8.28"
+      },
+      "contracts/interfaces/IZkIdentity.sol:IZkIdentity": {
+        "src": "contracts/interfaces/IZkIdentity.sol:9",
+        "inherit": [],
+        "libraries": [],
+        "methods": [
+          "verifyIdentityCredential(bytes32,bytes,bytes32[])",
+          "linkIdentity(address,bytes32,bytes)",
+          "revokeIdentity(address,bytes32)",
+          "isIdentityLinked(address,bytes32)"
+        ],
+        "linkReferences": [],
+        "errors": [],
+        "layout": {
+          "storage": [],
+          "types": {},
+          "layoutVersion": "1.2",
+          "flat": false,
+          "namespaces": {}
+        },
+        "solcVersion": "0.8.28"
+      },
+      "contracts/test/MockEntryPoint.sol:IAccount": {
+        "src": "contracts/test/MockEntryPoint.sol:4",
+        "inherit": [],
+        "libraries": [],
+        "methods": [
+          "executeWithIntent(address,uint256,bytes,bytes,uint256)"
+        ],
+        "linkReferences": [],
+        "errors": [],
+        "layout": {
+          "storage": [],
+          "types": {},
+          "layoutVersion": "1.2",
+          "flat": false,
+          "namespaces": {}
+        },
+        "solcVersion": "0.8.28"
+      },
+      "contracts/test/MockEntryPoint.sol:IAccountZk": {
+        "src": "contracts/test/MockEntryPoint.sol:14",
+        "inherit": [],
+        "libraries": [],
+        "methods": [
+          "executeWithZkIdentity(address,uint256,bytes,bytes,uint256,bytes32,bytes,bytes32)",
+          "batchExecuteWithZkIdentity(address[],uint256[],bytes[],bytes,uint256,bytes32,bytes32)"
+        ],
+        "linkReferences": [],
+        "errors": [],
+        "layout": {
+          "storage": [],
+          "types": {},
+          "layoutVersion": "1.2",
+          "flat": false,
+          "namespaces": {}
+        },
+        "solcVersion": "0.8.28"
+      },
+      "contracts/test/MockEntryPoint.sol:MockEntryPoint": {
+        "src": "contracts/test/MockEntryPoint.sol:37",
+        "version": {
+          "withMetadata": "90df49f1f75ea26e61dbf5f9cec898550ba3b0643640b2066d6715a625c6bc5d",
+          "withoutMetadata": "4c7b6c545e5c48f7436d69abbbfb4e9fb52de2eaddfe94c3c4fc5f4e9d5e9f40",
+          "linkedWithoutMetadata": "4c7b6c545e5c48f7436d69abbbfb4e9fb52de2eaddfe94c3c4fc5f4e9d5e9f40"
+        },
+        "inherit": [],
+        "libraries": [],
+        "methods": [
+          "depositTo(address)",
+          "addStake(uint32)",
+          "callExecute(address,address,uint256,bytes,bytes,uint256)",
+          "callExecuteWithZkIdentity(address,address,uint256,bytes,bytes,uint256,bytes32,bytes,bytes32)",
+          "callBatchExecuteWithZkIdentity(address,address[],uint256[],bytes[],bytes,uint256,bytes32,bytes32)"
+        ],
+        "linkReferences": [],
+        "errors": [],
+        "layout": {
+          "storage": [],
+          "types": {},
+          "layoutVersion": "1.2",
+          "flat": false,
+          "namespaces": {}
+        },
+        "solcVersion": "0.8.28"
+      }
+    },
+    {
+      "@account-abstraction/contracts/core/BaseAccount.sol:BaseAccount": {
+        "src": "@account-abstraction/contracts/core/BaseAccount.sol:16",
+        "inherit": [
+          "@account-abstraction/contracts/interfaces/IAccount.sol:IAccount"
+        ],
+        "libraries": [],
+        "methods": [
+          "getNonce()",
+          "entryPoint()",
+          "validateUserOp((address,uint256,bytes,bytes,bytes32,uint256,bytes32,bytes,bytes),bytes32,uint256)"
+        ],
+        "linkReferences": [],
+        "errors": [],
+        "layout": {
+          "storage": [],
+          "types": {},
+          "layoutVersion": "1.2",
+          "flat": false,
+          "namespaces": {}
+        },
+        "solcVersion": "0.8.28"
+      },
+      "@account-abstraction/contracts/core/UserOperationLib.sol:UserOperationLib": {
+        "src": "@account-abstraction/contracts/core/UserOperationLib.sol:12",
+        "inherit": [],
+        "libraries": [],
+        "methods": [],
+        "linkReferences": [],
+        "errors": [],
+        "layout": {
+          "storage": [],
+          "types": {},
+          "layoutVersion": "1.2",
+          "flat": false,
+          "namespaces": {}
+        },
+        "solcVersion": "0.8.28"
+      },
+      "@account-abstraction/contracts/interfaces/IAccount.sol:IAccount": {
+        "src": "@account-abstraction/contracts/interfaces/IAccount.sol:6",
+        "inherit": [],
+        "libraries": [],
+        "methods": [
+          "validateUserOp((address,uint256,bytes,bytes,bytes32,uint256,bytes32,bytes,bytes),bytes32,uint256)"
+        ],
+        "linkReferences": [],
+        "errors": [],
+        "layout": {
+          "storage": [],
+          "types": {},
+          "layoutVersion": "1.2",
+          "flat": false,
+          "namespaces": {}
+        },
+        "solcVersion": "0.8.28"
+      },
+      "@account-abstraction/contracts/interfaces/IAggregator.sol:IAggregator": {
+        "src": "@account-abstraction/contracts/interfaces/IAggregator.sol:9",
+        "inherit": [],
+        "libraries": [],
+        "methods": [
+          "validateSignatures(struct PackedUserOperation[],bytes)",
+          "validateUserOpSignature((address,uint256,bytes,bytes,bytes32,uint256,bytes32,bytes,bytes))",
+          "aggregateSignatures(struct PackedUserOperation[])"
+        ],
+        "linkReferences": [],
+        "errors": [],
+        "layout": {
+          "storage": [],
+          "types": {},
+          "layoutVersion": "1.2",
+          "flat": false,
+          "namespaces": {}
+        },
+        "solcVersion": "0.8.28"
+      },
+      "@account-abstraction/contracts/interfaces/IEntryPoint.sol:IEntryPoint": {
+        "src": "@account-abstraction/contracts/interfaces/IEntryPoint.sol:17",
+        "inherit": [
+          "@account-abstraction/contracts/interfaces/INonceManager.sol:INonceManager",
+          "@account-abstraction/contracts/interfaces/IStakeManager.sol:IStakeManager"
+        ],
+        "libraries": [],
+        "methods": [
+          "handleOps(struct PackedUserOperation[],address payable)",
+          "handleAggregatedOps(struct IEntryPoint.UserOpsPerAggregator[],address payable)",
+          "getUserOpHash((address,uint256,bytes,bytes,bytes32,uint256,bytes32,bytes,bytes))",
+          "getSenderAddress(bytes)",
+          "delegateAndRevert(address,bytes)"
+        ],
+        "linkReferences": [],
+        "errors": [],
+        "layout": {
+          "storage": [],
+          "types": {},
+          "layoutVersion": "1.2",
+          "flat": false,
+          "namespaces": {}
+        },
+        "solcVersion": "0.8.28"
+      },
+      "@account-abstraction/contracts/interfaces/INonceManager.sol:INonceManager": {
+        "src": "@account-abstraction/contracts/interfaces/INonceManager.sol:4",
+        "inherit": [],
+        "libraries": [],
+        "methods": [
+          "getNonce(address,uint192)",
+          "incrementNonce(uint192)"
+        ],
+        "linkReferences": [],
+        "errors": [],
+        "layout": {
+          "storage": [],
+          "types": {},
+          "layoutVersion": "1.2",
+          "flat": false,
+          "namespaces": {}
+        },
+        "solcVersion": "0.8.28"
+      },
+      "@account-abstraction/contracts/interfaces/IStakeManager.sol:IStakeManager": {
+        "src": "@account-abstraction/contracts/interfaces/IStakeManager.sol:9",
+        "inherit": [],
+        "libraries": [],
+        "methods": [
+          "getDepositInfo(address)",
+          "balanceOf(address)",
+          "depositTo(address)",
+          "addStake(uint32)",
+          "unlockStake()",
+          "withdrawStake(address payable)",
+          "withdrawTo(address payable,uint256)"
+        ],
+        "linkReferences": [],
+        "errors": [],
+        "layout": {
+          "storage": [],
+          "types": {},
+          "layoutVersion": "1.2",
+          "flat": false,
+          "namespaces": {}
+        },
+        "solcVersion": "0.8.28"
+      },
+      "@openzeppelin/contracts/utils/Panic.sol:Panic": {
+        "src": "@openzeppelin/contracts/utils/Panic.sol:26",
+        "inherit": [],
+        "libraries": [],
+        "methods": [],
+        "linkReferences": [],
+        "errors": [],
+        "layout": {
+          "storage": [],
+          "types": {},
+          "layoutVersion": "1.2",
+          "flat": false,
+          "namespaces": {}
+        },
+        "solcVersion": "0.8.28"
+      },
+      "@openzeppelin/contracts/utils/Strings.sol:Strings": {
+        "src": "@openzeppelin/contracts/utils/Strings.sol:13",
+        "inherit": [],
+        "libraries": [],
+        "methods": [],
+        "linkReferences": [],
+        "errors": [],
+        "layout": {
+          "storage": [],
+          "types": {},
+          "layoutVersion": "1.2",
+          "flat": false,
+          "namespaces": {}
+        },
+        "solcVersion": "0.8.28"
+      },
+      "@openzeppelin/contracts/utils/cryptography/ECDSA.sol:ECDSA": {
+        "src": "@openzeppelin/contracts/utils/cryptography/ECDSA.sol:12",
+        "inherit": [],
+        "libraries": [],
+        "methods": [],
+        "linkReferences": [],
+        "errors": [],
+        "layout": {
+          "storage": [],
+          "types": {},
+          "layoutVersion": "1.2",
+          "flat": false,
+          "namespaces": {}
+        },
+        "solcVersion": "0.8.28"
+      },
+      "@openzeppelin/contracts/utils/cryptography/MessageHashUtils.sol:MessageHashUtils": {
+        "src": "@openzeppelin/contracts/utils/cryptography/MessageHashUtils.sol:15",
+        "inherit": [],
+        "libraries": [],
+        "methods": [],
+        "linkReferences": [],
+        "errors": [],
+        "layout": {
+          "storage": [],
+          "types": {},
+          "layoutVersion": "1.2",
+          "flat": false,
+          "namespaces": {}
+        },
+        "solcVersion": "0.8.28"
+      },
+      "@openzeppelin/contracts/utils/math/Math.sol:Math": {
+        "src": "@openzeppelin/contracts/utils/math/Math.sol:12",
+        "inherit": [],
+        "libraries": [],
+        "methods": [],
+        "linkReferences": [],
+        "errors": [],
+        "layout": {
+          "storage": [],
+          "types": {},
+          "layoutVersion": "1.2",
+          "flat": false,
+          "namespaces": {}
+        },
+        "solcVersion": "0.8.28"
+      },
+      "@openzeppelin/contracts/utils/math/SafeCast.sol:SafeCast": {
+        "src": "@openzeppelin/contracts/utils/math/SafeCast.sol:19",
+        "inherit": [],
+        "libraries": [],
+        "methods": [],
+        "linkReferences": [],
+        "errors": [],
+        "layout": {
+          "storage": [],
+          "types": {},
+          "layoutVersion": "1.2",
+          "flat": false,
+          "namespaces": {}
+        },
+        "solcVersion": "0.8.28"
+      },
+      "@openzeppelin/contracts/utils/math/SignedMath.sol:SignedMath": {
+        "src": "@openzeppelin/contracts/utils/math/SignedMath.sol:11",
+        "inherit": [],
+        "libraries": [],
+        "methods": [],
+        "linkReferences": [],
+        "errors": [],
+        "layout": {
+          "storage": [],
+          "types": {},
+          "layoutVersion": "1.2",
+          "flat": false,
+          "namespaces": {}
+        },
+        "solcVersion": "0.8.28"
+      },
+      "contracts/ILIFSmartAccount.sol:ILIFSmartAccount": {
+        "src": "contracts/ILIFSmartAccount.sol:12",
+        "inherit": [
+          "@account-abstraction/contracts/core/BaseAccount.sol:BaseAccount",
+          "@account-abstraction/contracts/interfaces/IAccount.sol:IAccount"
+        ],
+        "libraries": [],
+        "methods": [
+          "(address,address)",
+          "entryPoint()",
+          "executeWithIntent(address,uint256,bytes,bytes,uint256)",
+          "()"
+        ],
+        "linkReferences": [],
+        "errors": [
+          {
+            "kind": "constructor",
+            "contract": "ILIFSmartAccount",
+            "src": "contracts/ILIFSmartAccount.sol:28"
+          },
+          {
+            "kind": "state-variable-immutable",
+            "name": "_entryPoint",
+            "src": "contracts/ILIFSmartAccount.sol:18"
+          }
+        ],
+        "layout": {
+          "storage": [
+            {
+              "contract": "ILIFSmartAccount",
+              "label": "owner",
+              "type": "t_address",
+              "src": "contracts/ILIFSmartAccount.sol:19"
+            }
+          ],
+          "types": {
+            "t_address": {
+              "label": "address"
+            }
+          },
+          "layoutVersion": "1.2",
+          "flat": false,
+          "namespaces": {}
+        },
+        "solcVersion": "0.8.28"
+      },
+      "contracts/ILIFSmartAccountZk.sol:ILIFSmartAccountZk": {
+        "src": "contracts/ILIFSmartAccountZk.sol:14",
+        "inherit": [
+          "contracts/ILIFSmartAccount.sol:ILIFSmartAccount",
+          "@account-abstraction/contracts/core/BaseAccount.sol:BaseAccount",
+          "@account-abstraction/contracts/interfaces/IAccount.sol:IAccount"
+        ],
+        "libraries": [],
+        "methods": [
+          "(address,address,address)",
+          "linkZkIdentity(bytes32,bytes)",
+          "revokeZkIdentity(bytes32)",
+          "executeWithZkIdentity(address,uint256,bytes,bytes,uint256,bytes32,bytes,bytes32)",
+          "batchExecuteWithZkIdentity(address[],uint256[],bytes[],bytes,uint256,bytes32,bytes32)"
+        ],
+        "linkReferences": [],
+        "errors": [
+          {
+            "kind": "constructor",
+            "contract": "ILIFSmartAccountZk",
+            "src": "contracts/ILIFSmartAccountZk.sol:38"
+          },
+          {
+            "kind": "state-variable-immutable",
+            "name": "zkIdentityRegistry",
+            "src": "contracts/ILIFSmartAccountZk.sol:19"
+          }
+        ],
+        "layout": {
+          "storage": [
+            {
+              "contract": "ILIFSmartAccountZk",
+              "label": "linkedIdentities",
+              "type": "t_mapping(t_bytes32,t_bool)",
+              "src": "contracts/ILIFSmartAccountZk.sol:22"
+            },
+            {
+              "contract": "ILIFSmartAccountZk",
+              "label": "executedIntents",
+              "type": "t_mapping(t_bytes32,t_bool)",
+              "src": "contracts/ILIFSmartAccountZk.sol:25"
+            }
+          ],
+          "types": {
+            "t_mapping(t_bytes32,t_bool)": {
+              "label": "mapping(bytes32 => bool)"
+            },
+            "t_bytes32": {
+              "label": "bytes32"
+            },
+            "t_bool": {
+              "label": "bool"
+            }
+          },
+          "layoutVersion": "1.2",
+          "flat": false,
+          "namespaces": {}
+        },
+        "solcVersion": "0.8.28"
+      },
+      "contracts/MockZkIdentityRegistry.sol:MockZkIdentityRegistry": {
+        "src": "contracts/MockZkIdentityRegistry.sol:11",
+        "inherit": [
+          "contracts/interfaces/IZkIdentity.sol:IZkIdentity"
+        ],
+        "libraries": [],
+        "methods": [
+          "verifyIdentityCredential(bytes32,bytes,bytes32[])",
+          "linkIdentity(address,bytes32,bytes)",
+          "revokeIdentity(address,bytes32)",
+          "isIdentityLinked(address,bytes32)",
+          "getIdentityOwner(bytes32)"
+        ],
+        "linkReferences": [],
+        "errors": [],
+        "layout": {
+          "storage": [
+            {
+              "contract": "MockZkIdentityRegistry",
+              "label": "accountIdentities",
+              "type": "t_mapping(t_address,t_mapping(t_bytes32,t_bool))",
+              "src": "contracts/MockZkIdentityRegistry.sol:13"
+            },
+            {
+              "contract": "MockZkIdentityRegistry",
+              "label": "identityOwners",
+              "type": "t_mapping(t_bytes32,t_address)",
+              "src": "contracts/MockZkIdentityRegistry.sol:14"
+            }
+          ],
+          "types": {
+            "t_mapping(t_address,t_mapping(t_bytes32,t_bool))": {
+              "label": "mapping(address => mapping(bytes32 => bool))"
+            },
+            "t_address": {
+              "label": "address"
+            },
+            "t_mapping(t_bytes32,t_bool)": {
+              "label": "mapping(bytes32 => bool)"
+            },
+            "t_bytes32": {
+              "label": "bytes32"
+            },
+            "t_bool": {
+              "label": "bool"
+            },
+            "t_mapping(t_bytes32,t_address)": {
+              "label": "mapping(bytes32 => address)"
+            }
+          },
+          "layoutVersion": "1.2",
+          "flat": false,
+          "namespaces": {}
+        },
+        "solcVersion": "0.8.28"
+      },
+      "contracts/interfaces/IZkIdentity.sol:IZkIdentity": {
+        "src": "contracts/interfaces/IZkIdentity.sol:9",
+        "inherit": [],
+        "libraries": [],
+        "methods": [
+          "verifyIdentityCredential(bytes32,bytes,bytes32[])",
+          "linkIdentity(address,bytes32,bytes)",
+          "revokeIdentity(address,bytes32)",
+          "isIdentityLinked(address,bytes32)"
+        ],
+        "linkReferences": [],
+        "errors": [],
+        "layout": {
+          "storage": [],
+          "types": {},
+          "layoutVersion": "1.2",
+          "flat": false,
+          "namespaces": {}
+        },
+        "solcVersion": "0.8.28"
+      },
+      "contracts/test/MockEntryPoint.sol:IAccount": {
+        "src": "contracts/test/MockEntryPoint.sol:4",
+        "inherit": [],
+        "libraries": [],
+        "methods": [
+          "executeWithIntent(address,uint256,bytes,bytes,uint256)"
+        ],
+        "linkReferences": [],
+        "errors": [],
+        "layout": {
+          "storage": [],
+          "types": {},
+          "layoutVersion": "1.2",
+          "flat": false,
+          "namespaces": {}
+        },
+        "solcVersion": "0.8.28"
+      },
+      "contracts/test/MockEntryPoint.sol:IAccountZk": {
+        "src": "contracts/test/MockEntryPoint.sol:14",
+        "inherit": [],
+        "libraries": [],
+        "methods": [
+          "executeWithZkIdentity(address,uint256,bytes,bytes,uint256,bytes32,bytes,bytes32)",
+          "batchExecuteWithZkIdentity(address[],uint256[],bytes[],bytes,uint256,bytes32,bytes32)"
+        ],
+        "linkReferences": [],
+        "errors": [],
+        "layout": {
+          "storage": [],
+          "types": {},
+          "layoutVersion": "1.2",
+          "flat": false,
+          "namespaces": {}
+        },
+        "solcVersion": "0.8.28"
+      },
+      "contracts/test/MockEntryPoint.sol:MockEntryPoint": {
+        "src": "contracts/test/MockEntryPoint.sol:37",
+        "inherit": [],
+        "libraries": [],
+        "methods": [
+          "depositTo(address)",
+          "addStake(uint32)",
+          "callExecute(address,address,uint256,bytes,bytes,uint256)",
+          "callExecuteWithZkIdentity(address,address,uint256,bytes,bytes,uint256,bytes32,bytes,bytes32)",
+          "callBatchExecuteWithZkIdentity(address,address[],uint256[],bytes[],bytes,uint256,bytes32,bytes32)"
+        ],
+        "linkReferences": [],
+        "errors": [],
+        "layout": {
+          "storage": [],
+          "types": {},
+          "layoutVersion": "1.2",
+          "flat": false,
+          "namespaces": {}
+        },
+        "solcVersion": "0.8.28"
+      }
+    }
+  ]
+}

@@ -1,5 +1,5 @@
 {
-  "_format": "hh3-artifact-1",
+  "_format": "hh-sol-artifact-1",
   "contractName": "IAccount",
   "sourceName": "contracts/test/MockEntryPoint.sol",
   "abi": [
@@ -40,8 +40,5 @@
   "bytecode": "0x",
   "deployedBytecode": "0x",
   "linkReferences": {},
-  "deployedLinkReferences": {},
-  "immutableReferences": {},
-  "inputSourceName": "project/contracts/test/MockEntryPoint.sol",
-  "buildInfoId": "solc-0_8_28-baeb4eb3ae03eb8b52fd4b5457d90ff6cd48278a"
+  "deployedLinkReferences": {}
 }
